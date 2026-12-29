@@ -1,0 +1,11 @@
+{
+  "name": "petly",
+  "version": "1.0.0",
+  "description": "Pet care keeper: vaccines, flea and worm treatments, grooming, meals, food stock, medicine courses, weight and costs, with a sheet for the sitter. No account, no server, works offline.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
