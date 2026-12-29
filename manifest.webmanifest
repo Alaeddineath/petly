@@ -1,0 +1,14 @@
+{
+  "name": "Petly: pet care keeper",
+  "short_name": "Petly",
+  "description": "Vaccines, flea and worm treatments, grooming, meals, food stock, medicine courses, weight and costs for your pets, with a sheet for the sitter. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf6f1",
+  "theme_color": "#c2410c",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
